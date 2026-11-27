@@ -1,0 +1,1 @@
+This particular lesson was about HTML basics where we talked about html tags and elements, html boilerplate,html links, images, text, etc 
